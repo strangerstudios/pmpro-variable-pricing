@@ -2,41 +2,41 @@
 # This file is distributed under the same license as the Paid Memberships Pro - Variable Pricing Add On plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Variable Pricing Add On 1.0.3\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-18T17:58:25+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-07T15:42:34+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Variable Pricing Add On 1.0.4\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-variable-pricing\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: pmpro-variable-pricing.php
 #: pmpro-variable-pricing.php:117
+#: pmpro-variable-pricing.php:3
 msgid "Paid Memberships Pro - Variable Pricing Add On"
 msgstr "Paid Memberships Pro - Add-On pour Prix Variables"
 
 #. Plugin URI of the plugin
-#: pmpro-variable-pricing.php
+#: pmpro-variable-pricing.php:4
 msgid "https://www.paidmembershipspro.com/add-ons/variable-pricing-add-on/"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-variable-pricing.php
+#: pmpro-variable-pricing.php:5
 msgid "Allow customers to set their own price when checking out for your membership levels."
 msgstr "Autoriser les clients à choisir leur propre prix lors du choix de niveau d'adhésion."
 
 #. Author of the plugin
-#: pmpro-variable-pricing.php
+#: pmpro-variable-pricing.php:7
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-variable-pricing.php
+#: pmpro-variable-pricing.php:8
 msgid "https://www.paidmembershipspro.com"
 msgstr ""
 
@@ -50,6 +50,7 @@ msgstr ""
 #: pmpro-variable-pricing.php:91
 #: pmpro-variable-pricing.php:202
 #: pmpro-variable-pricing.php:231
+#: pmpro-variable-pricing.php:236
 msgid "Variable Pricing"
 msgstr "Tarification variable"
 
@@ -108,6 +109,7 @@ msgstr "Vous pouvez laisser ce champ vide."
 #: pmpro-variable-pricing.php:227
 #: pmpro-variable-pricing.php:233
 #: pmpro-variable-pricing.php:261
+#: pmpro-variable-pricing.php:266
 #, php-format
 msgid "Between %1$s and %2$s."
 msgstr "Entre %1$s et %2$s."
@@ -118,6 +120,7 @@ msgstr "Entre %1$s et %2$s."
 #: pmpro-variable-pricing.php:253
 #: pmpro-variable-pricing.php:259
 #: pmpro-variable-pricing.php:287
+#: pmpro-variable-pricing.php:292
 #, php-format
 msgid "Minimum price of %s or higher."
 msgstr "Prix minimum de %s ou plus."
@@ -138,6 +141,7 @@ msgstr "Peu importe"
 #: pmpro-variable-pricing.php:320
 #: pmpro-variable-pricing.php:326
 #: pmpro-variable-pricing.php:354
+#: pmpro-variable-pricing.php:359
 #, php-format
 msgid "Suggested Price: %s."
 msgstr "Prix suggéré: %s."
@@ -147,6 +151,7 @@ msgstr "Prix suggéré: %s."
 #: pmpro-variable-pricing.php:381
 #: pmpro-variable-pricing.php:389
 #: pmpro-variable-pricing.php:434
+#: pmpro-variable-pricing.php:439
 #, php-format
 msgid "Enter a price between %1$s and %2$s."
 msgstr "Entrez un prix entre %1$s et %2$s."
@@ -156,6 +161,7 @@ msgstr "Entrez un prix entre %1$s et %2$s."
 #: pmpro-variable-pricing.php:387
 #: pmpro-variable-pricing.php:395
 #: pmpro-variable-pricing.php:440
+#: pmpro-variable-pricing.php:445
 #, php-format
 msgid "Enter a minimum price of %s or higher."
 msgstr "Entrez un prix minimum de %s ou plus."
@@ -165,6 +171,7 @@ msgstr "Entrez un prix minimum de %s ou plus."
 #: pmpro-variable-pricing.php:392
 #: pmpro-variable-pricing.php:400
 #: pmpro-variable-pricing.php:445
+#: pmpro-variable-pricing.php:450
 #, php-format
 msgid "Enter a price of %s or lower."
 msgstr "Entrez un prix de %s%s ou plus."
@@ -174,6 +181,7 @@ msgstr "Entrez un prix de %s%s ou plus."
 #: pmpro-variable-pricing.php:396
 #: pmpro-variable-pricing.php:404
 #: pmpro-variable-pricing.php:449
+#: pmpro-variable-pricing.php:454
 msgid "Enter a price for your membership"
 msgstr "Entrez un prix pour votre adhésion"
 
@@ -215,6 +223,7 @@ msgstr "Le prix le plus élevé accepté est %1$s%2$s. Veuillez entrer un nouvea
 #: pmpro-variable-pricing.php:632
 #: pmpro-variable-pricing.php:646
 #: pmpro-variable-pricing.php:691
+#: pmpro-variable-pricing.php:696
 #~ msgid "View Documentation"
 #~ msgstr "Afficher la documentation"
 
@@ -223,6 +232,7 @@ msgstr "Le prix le plus élevé accepté est %1$s%2$s. Veuillez entrer un nouvea
 #: pmpro-variable-pricing.php:632
 #: pmpro-variable-pricing.php:646
 #: pmpro-variable-pricing.php:691
+#: pmpro-variable-pricing.php:696
 #~ msgid "Docs"
 #~ msgstr "Documentation"
 
@@ -231,6 +241,7 @@ msgstr "Le prix le plus élevé accepté est %1$s%2$s. Veuillez entrer un nouvea
 #: pmpro-variable-pricing.php:633
 #: pmpro-variable-pricing.php:647
 #: pmpro-variable-pricing.php:692
+#: pmpro-variable-pricing.php:697
 #~ msgid "Visit Customer Support Forum"
 #~ msgstr "Visitez le forum de support client"
 
@@ -238,6 +249,7 @@ msgstr "Le prix le plus élevé accepté est %1$s%2$s. Veuillez entrer un nouvea
 #: pmpro-variable-pricing.php:633
 #: pmpro-variable-pricing.php:647
 #: pmpro-variable-pricing.php:692
+#: pmpro-variable-pricing.php:697
 #~ msgid "Support"
 #~ msgstr "Support"
 
@@ -288,6 +300,7 @@ msgstr ""
 #: pmpro-variable-pricing.php:234
 #: pmpro-variable-pricing.php:240
 #: pmpro-variable-pricing.php:268
+#: pmpro-variable-pricing.php:273
 #, php-format
 msgid "Between %1$s and %2$s per %3$s."
 msgstr ""
@@ -296,6 +309,7 @@ msgstr ""
 #: pmpro-variable-pricing.php:242
 #: pmpro-variable-pricing.php:248
 #: pmpro-variable-pricing.php:276
+#: pmpro-variable-pricing.php:281
 #, php-format
 msgid "Between %1$s and %2$s every %3$d %4$s."
 msgstr ""
@@ -304,6 +318,7 @@ msgstr ""
 #: pmpro-variable-pricing.php:259
 #: pmpro-variable-pricing.php:265
 #: pmpro-variable-pricing.php:293
+#: pmpro-variable-pricing.php:298
 #, php-format
 msgid "Minimum price of %1$s per %2$s."
 msgstr ""
@@ -312,6 +327,7 @@ msgstr ""
 #: pmpro-variable-pricing.php:266
 #: pmpro-variable-pricing.php:272
 #: pmpro-variable-pricing.php:300
+#: pmpro-variable-pricing.php:305
 #, php-format
 msgid "Minimum price of %1$s every %2$d %3$s."
 msgstr ""
@@ -320,6 +336,7 @@ msgstr ""
 #: pmpro-variable-pricing.php:276
 #: pmpro-variable-pricing.php:282
 #: pmpro-variable-pricing.php:310
+#: pmpro-variable-pricing.php:315
 #, php-format
 msgid "Maximum price of %s or lower."
 msgstr ""
@@ -328,6 +345,7 @@ msgstr ""
 #: pmpro-variable-pricing.php:282
 #: pmpro-variable-pricing.php:288
 #: pmpro-variable-pricing.php:316
+#: pmpro-variable-pricing.php:321
 #, php-format
 msgid "Maximum price of %1$s per %2$s."
 msgstr ""
@@ -336,6 +354,7 @@ msgstr ""
 #: pmpro-variable-pricing.php:289
 #: pmpro-variable-pricing.php:295
 #: pmpro-variable-pricing.php:323
+#: pmpro-variable-pricing.php:328
 #, php-format
 msgid "Maximum price of %1$s every %2$d %3$s."
 msgstr ""
@@ -343,6 +362,7 @@ msgstr ""
 #: pmpro-variable-pricing.php:297
 #: pmpro-variable-pricing.php:303
 #: pmpro-variable-pricing.php:331
+#: pmpro-variable-pricing.php:336
 msgid "Any."
 msgstr ""
 
@@ -350,6 +370,7 @@ msgstr ""
 #: pmpro-variable-pricing.php:301
 #: pmpro-variable-pricing.php:307
 #: pmpro-variable-pricing.php:335
+#: pmpro-variable-pricing.php:340
 #, php-format
 msgid "Any price per %s."
 msgstr ""
@@ -358,6 +379,7 @@ msgstr ""
 #: pmpro-variable-pricing.php:307
 #: pmpro-variable-pricing.php:313
 #: pmpro-variable-pricing.php:341
+#: pmpro-variable-pricing.php:346
 #, php-format
 msgid "Any price every %1$d %2$s."
 msgstr ""
@@ -366,6 +388,7 @@ msgstr ""
 #: pmpro-variable-pricing.php:326
 #: pmpro-variable-pricing.php:332
 #: pmpro-variable-pricing.php:360
+#: pmpro-variable-pricing.php:365
 #, php-format
 msgid "Suggested Price: %1$s per %2$s."
 msgstr ""
@@ -374,6 +397,7 @@ msgstr ""
 #: pmpro-variable-pricing.php:333
 #: pmpro-variable-pricing.php:339
 #: pmpro-variable-pricing.php:367
+#: pmpro-variable-pricing.php:372
 #, php-format
 msgid "Suggested Price: %1$s every %2$d %3$s."
 msgstr ""
@@ -381,6 +405,7 @@ msgstr ""
 #: pmpro-variable-pricing.php:407
 #: pmpro-variable-pricing.php:415
 #: pmpro-variable-pricing.php:460
+#: pmpro-variable-pricing.php:465
 #, php-format
 msgid "Your Price (%s)"
 msgstr ""
@@ -388,18 +413,21 @@ msgstr ""
 #: pmpro-variable-pricing.php:411
 #: pmpro-variable-pricing.php:419
 #: pmpro-variable-pricing.php:464
+#: pmpro-variable-pricing.php:469
 msgid "Your Price"
 msgstr ""
 
 #: pmpro-variable-pricing.php:425
 #: pmpro-variable-pricing.php:433
 #: pmpro-variable-pricing.php:478
+#: pmpro-variable-pricing.php:483
 msgid "Membership Pricing"
 msgstr ""
 
 #: pmpro-variable-pricing.php:434
 #: pmpro-variable-pricing.php:442
 #: pmpro-variable-pricing.php:487
+#: pmpro-variable-pricing.php:492
 msgid "Required Field"
 msgstr ""
 
@@ -407,6 +435,7 @@ msgstr ""
 #: pmpro-variable-pricing.php:443
 #: pmpro-variable-pricing.php:451
 #: pmpro-variable-pricing.php:496
+#: pmpro-variable-pricing.php:501
 #, php-format
 msgid "per %s"
 msgstr ""
@@ -415,6 +444,7 @@ msgstr ""
 #: pmpro-variable-pricing.php:446
 #: pmpro-variable-pricing.php:454
 #: pmpro-variable-pricing.php:499
+#: pmpro-variable-pricing.php:504
 #, php-format
 msgid "every %1$d %2$s"
 msgstr ""
@@ -422,4 +452,16 @@ msgstr ""
 #: pmpro-variable-pricing.php:87
 #: pmpro-variable-pricing.php:91
 msgid "Paid Memberships Pro - Variable Pricing Add On Documentation"
+msgstr ""
+
+#. translators: %s - formatted price.
+#: pmpro-variable-pricing.php:576
+#, php-format
+msgid "The lowest accepted price is %s. Please enter a new amount."
+msgstr ""
+
+#. translators: %s - formatted price.
+#: pmpro-variable-pricing.php:584
+#, php-format
+msgid "The highest accepted price is %s. Please enter a new amount."
 msgstr ""
