@@ -552,44 +552,41 @@ function pmprovp_pmpro_registration_checks( $continue ) {
 	if ( $continue ) {
 		global $pmpro_msg, $pmpro_msgt;
 
-		// was a price passed in?
-		// phpcs:disable WordPress.Security.NonceVerification.Recommended -- Value cast with floatval; this function enforces the min/max price.
-		if ( isset( $_REQUEST['price'] ) ) {
-			// get values
-			$level    = pmpro_getLevelAtCheckout();
-			$level_id = empty( $level->id ) ? null : intval( $level->id );
-			$vpfields = pmprovp_get_settings( $level_id );
+		// get values
+		$level    = pmpro_getLevelAtCheckout();
+		$level_id = empty( $level->id ) ? null : intval( $level->id );
+		$vpfields = pmprovp_get_settings( $level_id );
 
-			// Bail if the Variable Pricing is not set for this level.
-			if( empty( $vpfields['variable_pricing'] ) ){
-				return $continue;
-			}
-
-			// get price
-			$price = preg_replace( '[^0-9\.]', '', floatval( $_REQUEST['price'] ) );
-			// phpcs:enable WordPress.Security.NonceVerification.Recommended
-
-			// check that the price falls between the min and max
-			if ( (float) $price < (float) $vpfields['min_price'] ) {
-				$pmpro_msg  = sprintf(
-					// translators: %s - formatted price.
-					__( 'The lowest accepted price is %s. Please enter a new amount.', 'pmpro-variable-pricing' ),
-					esc_html( pmpro_formatPrice( $vpfields['min_price'] ) )
-				);
-				$pmpro_msgt = 'pmpro_error';
-				$continue   = false;
-			} elseif ( ! empty( $vpfields['max_price'] ) && ( (float) $price > (float) $vpfields['max_price'] ) ) {
-				$pmpro_msg  = sprintf(
-					// translators: %s - formatted price.
-					__( 'The highest accepted price is %s. Please enter a new amount.', 'pmpro-variable-pricing' ),
-					esc_html( pmpro_formatPrice( $vpfields['max_price'] ) )
-				);
-				$pmpro_msgt = 'pmpro_error';
-				$continue   = false;
-			}
-
-			// all good!
+		// Bail if the Variable Pricing is not set for this level.
+		if( empty( $vpfields['variable_pricing'] ) ){
+			return $continue;
 		}
+
+		// Get the price. A missing price is treated as 0 so that the min price is still enforced.
+		// phpcs:disable WordPress.Security.NonceVerification.Recommended -- Value cast with floatval; this function enforces the min/max price.
+		$price = isset( $_REQUEST['price'] ) ? preg_replace( '[^0-9\.]', '', floatval( $_REQUEST['price'] ) ) : 0;
+		// phpcs:enable WordPress.Security.NonceVerification.Recommended
+
+		// check that the price falls between the min and max
+		if ( (float) $price < (float) $vpfields['min_price'] ) {
+			$pmpro_msg  = sprintf(
+				// translators: %s - formatted price.
+				__( 'The lowest accepted price is %s. Please enter a new amount.', 'pmpro-variable-pricing' ),
+				esc_html( pmpro_formatPrice( $vpfields['min_price'] ) )
+			);
+			$pmpro_msgt = 'pmpro_error';
+			$continue   = false;
+		} elseif ( ! empty( $vpfields['max_price'] ) && ( (float) $price > (float) $vpfields['max_price'] ) ) {
+			$pmpro_msg  = sprintf(
+				// translators: %s - formatted price.
+				__( 'The highest accepted price is %s. Please enter a new amount.', 'pmpro-variable-pricing' ),
+				esc_html( pmpro_formatPrice( $vpfields['max_price'] ) )
+			);
+			$pmpro_msgt = 'pmpro_error';
+			$continue   = false;
+		}
+
+		// all good!
 	}
 
 	return $continue;
