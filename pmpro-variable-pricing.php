@@ -552,44 +552,46 @@ function pmprovp_pmpro_registration_checks( $continue ) {
 	if ( $continue ) {
 		global $pmpro_msg, $pmpro_msgt;
 
-		// was a price passed in?
+		// get values
+		$level    = pmpro_getLevelAtCheckout();
+		$level_id = empty( $level->id ) ? null : intval( $level->id );
+		$vpfields = pmprovp_get_settings( $level_id );
+
+		// Bail if the Variable Pricing is not set for this level.
+		if( empty( $vpfields['variable_pricing'] ) ){
+			return $continue;
+		}
+
+		// Get the price. If no price was submitted (e.g. a form without the price field), check the level's saved price, which is what will be charged.
 		// phpcs:disable WordPress.Security.NonceVerification.Recommended -- Value cast with floatval; this function enforces the min/max price.
 		if ( isset( $_REQUEST['price'] ) ) {
-			// get values
-			$level    = pmpro_getLevelAtCheckout();
-			$level_id = empty( $level->id ) ? null : intval( $level->id );
-			$vpfields = pmprovp_get_settings( $level_id );
-
-			// Bail if the Variable Pricing is not set for this level.
-			if( empty( $vpfields['variable_pricing'] ) ){
-				return $continue;
-			}
-
-			// get price
 			$price = preg_replace( '[^0-9\.]', '', floatval( $_REQUEST['price'] ) );
-			// phpcs:enable WordPress.Security.NonceVerification.Recommended
-
-			// check that the price falls between the min and max
-			if ( (float) $price < (float) $vpfields['min_price'] ) {
-				$pmpro_msg  = sprintf(
-					// translators: %s - formatted price.
-					__( 'The lowest accepted price is %s. Please enter a new amount.', 'pmpro-variable-pricing' ),
-					esc_html( pmpro_formatPrice( $vpfields['min_price'] ) )
-				);
-				$pmpro_msgt = 'pmpro_error';
-				$continue   = false;
-			} elseif ( ! empty( $vpfields['max_price'] ) && ( (float) $price > (float) $vpfields['max_price'] ) ) {
-				$pmpro_msg  = sprintf(
-					// translators: %s - formatted price.
-					__( 'The highest accepted price is %s. Please enter a new amount.', 'pmpro-variable-pricing' ),
-					esc_html( pmpro_formatPrice( $vpfields['max_price'] ) )
-				);
-				$pmpro_msgt = 'pmpro_error';
-				$continue   = false;
-			}
-
-			// all good!
+		} else {
+			$saved_level = pmpro_getLevel( $level_id );
+			$price       = empty( $saved_level->initial_payment ) ? 0 : $saved_level->initial_payment;
 		}
+		// phpcs:enable WordPress.Security.NonceVerification.Recommended
+
+		// check that the price falls between the min and max
+		if ( (float) $price < (float) $vpfields['min_price'] ) {
+			$pmpro_msg  = sprintf(
+				// translators: %s - formatted price.
+				__( 'The lowest accepted price is %s. Please enter a new amount.', 'pmpro-variable-pricing' ),
+				esc_html( pmpro_formatPrice( $vpfields['min_price'] ) )
+			);
+			$pmpro_msgt = 'pmpro_error';
+			$continue   = false;
+		} elseif ( ! empty( $vpfields['max_price'] ) && ( (float) $price > (float) $vpfields['max_price'] ) ) {
+			$pmpro_msg  = sprintf(
+				// translators: %s - formatted price.
+				__( 'The highest accepted price is %s. Please enter a new amount.', 'pmpro-variable-pricing' ),
+				esc_html( pmpro_formatPrice( $vpfields['max_price'] ) )
+			);
+			$pmpro_msgt = 'pmpro_error';
+			$continue   = false;
+		}
+
+		// all good!
 	}
 
 	return $continue;
