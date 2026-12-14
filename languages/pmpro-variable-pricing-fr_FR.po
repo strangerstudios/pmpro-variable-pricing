@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-07T15:42:34+00:00\n"
-"Project-Id-Version: Paid Memberships Pro - Variable Pricing Add On 1.0.4\n"
+"POT-Creation-Date: 2026-12-14T20:46:12+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Variable Pricing Add On 1.0.5\n"
 "Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-variable-pricing\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -224,6 +224,7 @@ msgstr "Le prix le plus élevé accepté est %1$s%2$s. Veuillez entrer un nouvea
 #: pmpro-variable-pricing.php:646
 #: pmpro-variable-pricing.php:691
 #: pmpro-variable-pricing.php:696
+#: pmpro-variable-pricing.php:698
 #~ msgid "View Documentation"
 #~ msgstr "Afficher la documentation"
 
@@ -233,6 +234,7 @@ msgstr "Le prix le plus élevé accepté est %1$s%2$s. Veuillez entrer un nouvea
 #: pmpro-variable-pricing.php:646
 #: pmpro-variable-pricing.php:691
 #: pmpro-variable-pricing.php:696
+#: pmpro-variable-pricing.php:698
 #~ msgid "Docs"
 #~ msgstr "Documentation"
 
@@ -242,6 +244,7 @@ msgstr "Le prix le plus élevé accepté est %1$s%2$s. Veuillez entrer un nouvea
 #: pmpro-variable-pricing.php:647
 #: pmpro-variable-pricing.php:692
 #: pmpro-variable-pricing.php:697
+#: pmpro-variable-pricing.php:699
 #~ msgid "Visit Customer Support Forum"
 #~ msgstr "Visitez le forum de support client"
 
@@ -250,6 +253,7 @@ msgstr "Le prix le plus élevé accepté est %1$s%2$s. Veuillez entrer un nouvea
 #: pmpro-variable-pricing.php:647
 #: pmpro-variable-pricing.php:692
 #: pmpro-variable-pricing.php:697
+#: pmpro-variable-pricing.php:699
 #~ msgid "Support"
 #~ msgstr "Support"
 
@@ -456,12 +460,14 @@ msgstr ""
 
 #. translators: %s - formatted price.
 #: pmpro-variable-pricing.php:576
+#: pmpro-variable-pricing.php:579
 #, php-format
 msgid "The lowest accepted price is %s. Please enter a new amount."
 msgstr ""
 
 #. translators: %s - formatted price.
 #: pmpro-variable-pricing.php:584
+#: pmpro-variable-pricing.php:587
 #, php-format
 msgid "The highest accepted price is %s. Please enter a new amount."
 msgstr ""
