@@ -562,9 +562,14 @@ function pmprovp_pmpro_registration_checks( $continue ) {
 			return $continue;
 		}
 
-		// Get the price. A missing price is treated as 0 so that the min price is still enforced.
+		// Get the price. If no price was submitted (e.g. a form without the price field), check the level's saved price, which is what will be charged.
 		// phpcs:disable WordPress.Security.NonceVerification.Recommended -- Value cast with floatval; this function enforces the min/max price.
-		$price = isset( $_REQUEST['price'] ) ? preg_replace( '[^0-9\.]', '', floatval( $_REQUEST['price'] ) ) : 0;
+		if ( isset( $_REQUEST['price'] ) ) {
+			$price = preg_replace( '[^0-9\.]', '', floatval( $_REQUEST['price'] ) );
+		} else {
+			$saved_level = pmpro_getLevel( $level_id );
+			$price       = empty( $saved_level->initial_payment ) ? 0 : $saved_level->initial_payment;
+		}
 		// phpcs:enable WordPress.Security.NonceVerification.Recommended
 
 		// check that the price falls between the min and max
