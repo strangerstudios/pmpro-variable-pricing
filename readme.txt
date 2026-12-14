@@ -2,8 +2,8 @@
 Contributors: strangerstudios
 Tags: paid memberships pro, pmpro, membership, donate, donations, charity, charities
 Requires at least: 5.2
-Tested up to: 7.1
-Stable tag: 1.0.4
+Tested up to: 7.2
+Stable tag: 1.0.5
 
 Allow customers to set their own price when checking out for your membership levels.
 
@@ -23,6 +23,9 @@ This plugin requires Paid Memberships Pro.
 Please post it in the issues section of GitHub and we'll fix it as soon as we can. Thanks for helping. https://github.com/strangerstudios/pmpro-variable-pricing/issues
 
 == Changelog ==
+= 1.0.5 - 2026-12-14 =
+* SECURITY: The Min and Max Price are now enforced at checkout even when no price is submitted, so Variable Pricing levels can no longer be checked out below the minimum. #62 (@dparker1005, @kta1kri)
+
 = 1.0.4 - 2026-12-07 =
 * ENHANCEMENT: The minimum and maximum price errors at checkout now show the price formatted for the site's currency. #60 (@dparker1005)
 * BUG FIX: Fixed an issue where currency symbols and other non-numeric characters were not stripped from the Min, Max and Suggested Price settings, which could stop the minimum price from being enforced or block checkout. Re-save affected levels to apply the fix. #59 (@dparker1005)
